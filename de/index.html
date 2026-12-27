@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moogy</title>
+<meta name="description" content="Moogy ist ein Kartenspiel für iPhone. Check im Gym ein, öffne eine Kiste und greif das Deck eines Freundes an.">
+<link rel="alternate" hreflang="de" href="https://moogy.app/de/">
+<link rel="alternate" hreflang="en" href="https://moogy.app/">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
+</head>
+<body class="start">
+<header><a class="brand" href="/de/"><img src="/logo.svg" alt="Moogy" width="1200" height="420"></a><nav><a href="/hilfe/">Hilfe</a><a href="/" hreflang="en" lang="en">English</a></nav></header>
+<main class="home">
+<section class="sky">
+<img src="/pictures/cloud-1.avif" alt="" class="cloud c1"><img src="/pictures/cloud-3.avif" alt="" class="cloud c2"><img src="/pictures/cloud-1.avif" alt="" class="cloud c3">
+<div class="words">
+<img class="logo" src="/logo.svg" alt="Moogy" width="1200" height="420">
+<h1 class="loud"><span style="--i:0">Angreifen</span> <span style="--i:1">darf</span> <span style="--i:2">nur,</span> <span style="--i:3">wer</span> <span style="--i:4">trainiert</span></h1>
+<p>Moogy ist ein Kartenspiel für iPhone. Karten und Angriffe bekommst du, wenn du ins Gym gehst.</p>
+<p class="soon"><span>Bald im App Store</span></p>
+</div>
+<div class="island" data-scroll="0.6 -0.6">
+<img src="/pictures/tower.avif" alt="" class="tower" width="928" height="1100">
+<img src="/pictures/figure-dwarf.avif" alt="" class="figure dwarf"><img src="/pictures/figure-captain.avif" alt="" class="figure captain">
+<img src="/pictures/bank-left.avif" alt="" class="bank left"><img src="/pictures/bank-right.avif" alt="" class="bank right">
+</div>
+<div class="show" data-scroll="0.95 0.2">
+<img src="/pictures/card-cloud_sheep.avif" alt="" class="fan f1"><img src="/pictures/card-storm_griffin.avif" alt="" class="fan f2"><img src="/pictures/card-cloud_dragon.avif" alt="" class="fan f3"><img src="/pictures/card-sky_paladin.avif" alt="" class="fan f4">
+<div class="phone" role="img" aria-label="Die App auf dem iPhone: einchecken, Kiste öffnen, Deck bauen, kämpfen">
+<img src="/pictures/de-gym.avif" alt="" class="on"><img src="/pictures/de-chest.avif" alt=""><img src="/pictures/de-deck.avif" alt=""><img src="/pictures/de-duel.avif" alt=""><i class="tap"></i>
+</div>
+</div>
+</section>
+
+<section class="day">
+<h2 class="loud rise">So läuft ein Tag</h2>
+<article class="step">
+<div class="say rise"><h3>Geh ins Gym</h3><p>Tippe dort auf "Ich trainiere jetzt". Einmal am Tag bekommst du eine Kiste und 3 Stunden Zeit für einen Angriff.</p></div>
+<div class="tile scene rise"><div class="gym" id="gym"><div class="room"><img src="/pictures/gym-active.avif" alt="" class="inside" loading="lazy"><img src="/pictures/gym-before.avif" alt="" class="outside" loading="lazy"></div>
+<div class="act"><button type="button">Ich trainiere jetzt<i class="tap"></i></button><p class="timer"><span>Zeit für deinen Angriff</span><b>3:00:00</b></p></div></div></div>
+</article>
+<article class="step">
+<div class="say rise"><h3>Öffne die Kiste</h3><p>In jeder Kiste steckt eine Karte. Mit etwas Glück wird sie beim Öffnen wertvoller. Tippe auf die Kiste und probier es aus.</p></div>
+<div class="tile scene rise"><button type="button" class="chest" id="chest" aria-label="Kiste öffnen"><i class="glow"></i>
+<img src="/pictures/chest-closed.avif" alt="" class="on" loading="lazy"><img src="/pictures/chest-1.avif" alt="" loading="lazy"><img src="/pictures/chest-2.avif" alt="" loading="lazy"><img src="/pictures/chest-3.avif" alt="" loading="lazy"><img src="/pictures/chest-5.avif" alt="" loading="lazy">
+<span class="card"><img src="/pictures/card-back.avif" alt="" class="back" loading="lazy"><img src="/pictures/card-sky_paladin.avif" alt="" class="front" loading="lazy"></span></button>
+<p class="found" id="found"><b></b><span></span></p></div>
+</article>
+<article class="step">
+<div class="say rise"><h3>Greif deine Freunde an</h3><p>Wähl 5 Karten für dein Deck. Es verteidigt dich auch, wenn du nicht da bist.</p></div>
+<div class="tile scene rise"><div class="duel" id="duel"><img src="/pictures/card-cloud_dragon.avif" alt="" class="me" loading="lazy"><img src="/pictures/card-goblin_captain.avif" alt="" class="foe" loading="lazy"><img src="/pictures/slash.avif" alt="" class="slash" loading="lazy"><img src="/pictures/hit.avif" alt="" class="hit" loading="lazy"></div></div>
+</article>
+</section>
+
+<section class="cards">
+<h2 class="loud rise">Karten in vier Seltenheiten</h2>
+<p class="lead rise">Vom Knappen bis zum Wolkendrachen. Doppelte Karten bringen das nächste Level.</p>
+<div class="wall" id="wall">
+<div class="slot rise" style="--i:0"><img src="/pictures/card-wizard_apprentice.avif" alt="Zauberlehrling" class="on" loading="lazy"></div>
+<div class="slot rise" style="--i:1"><img src="/pictures/card-archmage.avif" alt="Erzmagier" class="on" loading="lazy"></div>
+<div class="slot rise" style="--i:2"><img src="/pictures/card-cloud_dragon.avif" alt="Wolkendrache" class="on" loading="lazy"></div>
+<div class="slot rise" style="--i:3"><img src="/pictures/card-elf_archer.avif" alt="Elfen-Bogenschützin" class="on" loading="lazy"></div>
+<div class="slot rise" style="--i:4"><img src="/pictures/card-cloud_sheep.avif" alt="Wolkenschaf" class="on" loading="lazy"></div>
+</div>
+</section>
+
+<section class="more">
+<div class="top"><h2 class="loud rise">Dranbleiben, auch an Ruhetagen</h2><img src="/pictures/figure-hamster.avif" alt="" class="hamster" loading="lazy"></div>
+<div class="tiles">
+<article class="tile rise" style="--i:0"><img src="/pictures/trophy.avif" alt="" loading="lazy"><h3>Deine Gruppe</h3><p>Bis zu 10 Leute kämpfen um Trophäen und haben ein gemeinsames Wochenziel.</p></article>
+<article class="tile rise" style="--i:1"><img src="/pictures/streak.avif" alt="" loading="lazy"><h3>Dein Streak</h3><p>Du nimmst dir 2 bis 5 Trainings pro Woche vor. Schaffst du sie, wächst dein Streak.</p></article>
+<article class="tile rise" style="--i:2"><img src="/pictures/puzzle.avif" alt="" loading="lazy"><h3>Rätsel des Tages</h3><p>Jeden Tag gibt es ein neues Rätsel, auch zu Hause. Damit sammelst du für eine weitere Kiste.</p></article>
+<article class="tile rise" style="--i:3"><img src="/pictures/friends.avif" alt="" loading="lazy"><h3>Ohne Freunde starten</h3><p>Dann spielst du in einer offenen Gruppe. Dein Gym sehen die anderen nicht.</p></article>
+</div>
+</section>
+
+<section class="dawn" data-scroll="0.8 -0.2">
+<img src="/pictures/cloud-3.avif" alt="" class="cloud c1" loading="lazy"><img src="/pictures/cloud-1.avif" alt="" class="cloud c2" loading="lazy">
+<div class="home-again"><img src="/pictures/tower.avif" alt="" class="tower" width="928" height="1100" loading="lazy"><img src="/pictures/figure-sheep.avif" alt="" class="sheep" loading="lazy"></div>
+<h2 class="loud rise">Neuer Tag, neue Kiste</h2>
+<p class="soon rise"><span>Bald im App Store</span></p>
+</section>
+</main>
+<script type="application/json" id="deck">[{"id":"sky_paladin","name":"Himmelspaladin","rarity":"epic","label":"Epische Karte"},{"id":"cloud_sheep","name":"Wolkenschaf","rarity":"common","label":"Gewöhnliche Karte"},{"id":"cloud_dragon","name":"Wolkendrache","rarity":"legendary","label":"Legendäre Karte"},{"id":"goblin_captain","name":"Goblin-Hauptmann","rarity":"rare","label":"Seltene Karte"},{"id":"storm_griffin","name":"Sturmgreif","rarity":"epic","label":"Epische Karte"},{"id":"wizard_apprentice","name":"Zauberlehrling","rarity":"rare","label":"Seltene Karte"},{"id":"angry_dwarf","name":"Wütender Zwerg","rarity":"common","label":"Gewöhnliche Karte"},{"id":"archmage","name":"Erzmagier","rarity":"epic","label":"Epische Karte"},{"id":"mountain_troll","name":"Bergtroll","rarity":"rare","label":"Seltene Karte"},{"id":"squire","name":"Knappe","rarity":"common","label":"Gewöhnliche Karte"},{"id":"elf_archer","name":"Elfen-Bogenschützin","rarity":"rare","label":"Seltene Karte"},{"id":"bard","name":"Barde","rarity":"common","label":"Gewöhnliche Karte"},{"id":"sky_pirate","name":"Himmelspirat","rarity":"common","label":"Gewöhnliche Karte"}]</script>
+<script src="/home.js" defer></script>
+
+<footer><a href="/hilfe/">Hilfe</a><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a></footer>
+</body>
+</html>

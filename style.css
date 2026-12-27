@@ -1,0 +1,36 @@
+/* moogy.app. No web fonts and nothing from other servers: the privacy policy says so. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #0f1430);
+  --ink: light-dark(#14162b, #f3f1ec);
+  --soft: light-dark(#565a75, #b3b6cc);
+  --field: light-dark(#dceefa, #1a2145);
+  --link: light-dark(#0b5c93, #8fd0ff);
+}
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.6 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-x: clip;
+}
+a { color: var(--link); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid #f0a02c; outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; overflow-wrap: break-word; }
+h1 { font-size: clamp(32px, 5.4vw, 50px); font-weight: 800; margin: 0 0 16px; }
+h2 { font-size: 24px; font-weight: 700; margin: 40px 0 10px; }
+h3 { font-size: 22px; font-weight: 700; margin: 20px 0 6px; }
+p, ul, ol { margin: 0 0 16px; }
+li { margin-bottom: 8px; }
+
+header, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; padding: 12px max(5vw, 20px); }
+header { justify-content: space-between; }
+header img { display: block; width: 132px; height: auto; }
+header a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
+footer { background: var(--field); padding-block: 20px; }
+footer a { color: inherit; }
+
+/* Text pages */
+main.text { max-width: 720px; margin-inline: auto; padding: 28px 20px 72px; }
+main.text h1 { font-size: clamp(30px, 5vw, 40px); }
+.button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 14px; background: #f0a02c; color: #14162b; font-weight: 700; text-decoration: none; }
