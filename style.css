@@ -34,3 +34,10 @@ footer a { color: inherit; }
 main.text { max-width: 720px; margin-inline: auto; padding: 28px 20px 72px; }
 main.text h1 { font-size: clamp(30px, 5vw, 40px); }
 .button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 14px; background: #f0a02c; color: #14162b; font-weight: 700; text-decoration: none; }
+
+/* Invitation */
+.steps { padding-left: 1.4em; }
+.steps li { margin-bottom: 28px; padding-left: 4px; }
+.steps li::marker { font-weight: 800; }
+.code { font-family: ui-monospace, monospace; letter-spacing: 0.08em; white-space: nowrap; }
+body:not(.invited) .with-code, .invited .without-code { display: none; }
